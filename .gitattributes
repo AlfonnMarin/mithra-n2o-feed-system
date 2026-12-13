@@ -1,0 +1,13 @@
+* text=auto
+
+*.m      text diff=matlab eol=lf
+*.md     text eol=lf
+*.yml    text eol=lf
+*.cff    text eol=lf
+
+# Binarios de MATLAB / Simulink
+*.mat    binary
+*.slx    binary -text merge=binary
+*.mlx    binary -text merge=binary
+*.fig    binary
+*.mdl    text

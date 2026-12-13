@@ -1,0 +1,33 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  test:
+    name: Tests MATLAB + Simulink
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Instalar MATLAB y Simulink
+        uses: matlab-actions/setup-matlab@v2
+        with:
+          release: latest
+          products: Simulink
+
+      - name: Ejecutar pruebas
+        uses: matlab-actions/run-tests@v2
+        with:
+          source-folder: src; config
+          select-by-folder: tests
+          test-results-junit: test-results/results.xml
+
+      - name: Publicar resultados
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: test-results
+          path: test-results/
