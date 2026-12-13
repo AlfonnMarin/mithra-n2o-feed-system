@@ -1,31 +1,18 @@
 # ---------------------------------------------------------------
-#  Archivos generados por FS_Master_Simulink_v3.m en cada ejecucion
-#  (la unica fuente es el script maestro)
+#  Archivos generados por el simulador (FS_Master.m / tests)
 # ---------------------------------------------------------------
-fs_data.mat
-FS_Simulink.slx
+build/
+test-results/
 
-n2o_props.m
-n2o_props_P.m
-n2o_props_hl.m
-get_fs.m
-fs_mix_state.m
-fs_line_state.m
-fs_choke_dp_liq.m
-fs_valve.m
-fs_orifice_flow.m
-fs_trap_state.m
-sim_ecu.m
-sim_line_flow.m
-sim_tank_node.m
-sim_seg1.m
-sim_seg2_pv1.m
-sim_seg3_tube2.m
-sim_seg4_xv1.m
-sim_injector.m
-
-# Restos de versiones anteriores
-to_bar.m
+# Restos de la v3.1, que generaba archivos en la carpeta de trabajo
+/fs_data.mat
+/FS_Simulink.slx
+/n2o_props*.m
+/get_fs.m
+/fs_*.m
+!/fs_setup.m
+/sim_*.m
+/to_bar.m
 
 # ---------------------------------------------------------------
 #  MATLAB / Simulink
@@ -41,6 +28,7 @@ to_bar.m
 slprj/
 sccprj/
 codegen/
+resources/project/
 *.mlappinstall
 *.mltbx
 
