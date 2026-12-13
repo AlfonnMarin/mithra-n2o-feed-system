@@ -12,6 +12,7 @@ classdef FsRegressionTest < matlab.unittest.TestCase
 
     methods (TestClassSetup)
         function runDefaultPipeline(tc)
+            addpath(fileparts(fileparts(mfilename('fullpath'))));
             fs_setup();
             opts = struct('plot', false, 'open_model', false, 'to_workspace', false);
             tc.Out = run_complete_pipeline(fs_default_config(), false, opts);

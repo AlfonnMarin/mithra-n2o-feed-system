@@ -3,6 +3,7 @@ classdef TankFillTest < matlab.unittest.TestCase
 
     methods (TestClassSetup)
         function setupPath(~)
+            addpath(fileparts(fileparts(mfilename('fullpath'))));
             fs_setup();
         end
     end

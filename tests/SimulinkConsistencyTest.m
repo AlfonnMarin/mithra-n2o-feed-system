@@ -4,6 +4,7 @@ classdef SimulinkConsistencyTest < matlab.unittest.TestCase
 
     methods (TestClassSetup)
         function requireSimulink(tc)
+            addpath(fileparts(fileparts(mfilename('fullpath'))));
             fs_setup();
             tc.assumeTrue(~isempty(ver('simulink')) && license('test', 'Simulink'), ...
                 'Simulink no esta disponible: se omite la comparacion MATLAB vs Simulink.');
