@@ -1,19 +1,19 @@
 cff-version: 1.2.0
-message: "Si usas este simulador en un trabajo, cítalo con estos metadatos."
-title: "Simulador del sistema de alimentación de N2O — PARANOX Mk-1"
+message: "If you use this software, please cite it using these metadata."
+title: "N2O Feed System Simulator — PARANOX Mk-1"
 abstract: >-
-  Herramienta en MATLAB y Simulink para analizar y dimensionar el sistema de
-  alimentación de óxido nitroso autopresurizado del banco de ensayos PARANOX Mk-1
-  (LEEM, ETSIAE-UPM): descarga del depósito bifásico, pérdidas de carga en la línea,
-  gasto en la placa inyectora (modelo de Dyer) y estado del oxidante para NASA CEA.
+  MATLAB and Simulink tool to analyse and size the self-pressurised nitrous
+  oxide feed system of the PARANOX Mk-1 hybrid rocket test bench (LEEM,
+  ETSIAE-UPM): two-phase tank blowdown, line pressure losses, injector mass
+  flow (Dyer model) and oxidiser state for NASA CEA.
 type: software
 authors:
   - given-names: Alfonso
     family-names: Marín-Herlinger Requena
     affiliation: "LEEM, ETSIAE, Universidad Politécnica de Madrid"
-repository-code: "https://github.com/alfonnmarin/mithra-n2o-feed-system"
+repository-code: "https://github.com/AlfonnMarin/mithra-n2o-feed-system"
 license: MIT
-version: 3.2.0
+version: 3.2.1
 date-released: 2026-12-13
 keywords:
   - nitrous oxide

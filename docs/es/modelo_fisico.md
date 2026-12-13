@@ -1,6 +1,6 @@
 # Documentación técnica — modelo físico y arquitectura numérica
 
-> Parte de la documentación del [simulador del sistema de alimentación de N2O](../README.md).
+> Parte de la documentación del [simulador del sistema de alimentación de N2O](../../README.es.md). *[English version](../physical_model.md)*
 
 ## 1. Modelo físico
 

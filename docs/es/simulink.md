@@ -1,6 +1,6 @@
 # Documentación técnica — modelo de Simulink
 
-> Parte de la documentación del [simulador del sistema de alimentación de N2O](../README.md).
+> Parte de la documentación del [simulador del sistema de alimentación de N2O](../../README.es.md). *[English version](../simulink_model.md)*
 
 ## 1. Modelo de Simulink
 
