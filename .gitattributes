@@ -11,3 +11,4 @@
 *.mlx    binary -text merge=binary
 *.fig    binary
 *.mdl    text
+*.png    binary

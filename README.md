@@ -255,6 +255,16 @@ Valores obtenidos con la configuración por defecto (modelo de línea a). Sirven
 | Balance del depósito | Masa: ~10⁻¹⁴ kg · Energía: 0,005 % |
 | Barrido (objetivo 400 g/s) | 15,4 orificios interpolado → **15 orificios**: 392 g/s, 49,5 bar, ΔP_iny/Pc = 65 % |
 
+### Figuras de referencia
+
+**Figura 1 — Secuencia de ensayo.** Aperturas de válvulas, presiones por nodo, caudales y pérdidas de carga a lo largo de los 35 s de la secuencia.
+
+![Figura 1: secuencia de válvulas, presiones por nodo, caudales y pérdidas en línea](docs/img/fig1_secuencia_y_presiones.png)
+
+**Figura 4 — Perfil de presiones en el punto nominal (T + 2,25 s).** Presión en cada componente, del depósito a la cámara, y caída de presión de cada elemento (ΔP total en línea = 7,52 bar). Los antirretornos CV-1 y CV-2 son las mayores pérdidas, con 1,68 bar cada uno.
+
+![Figura 4: perfil de presiones y pérdidas por componente](docs/img/fig4_perfil_presiones.png)
+
 ## 9. Estructura del repositorio
 
 ```
